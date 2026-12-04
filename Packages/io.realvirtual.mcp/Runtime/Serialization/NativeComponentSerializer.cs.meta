@@ -1,0 +1,9 @@
+fileFormatVersion: 2
+guid: cc8009444e06ef84f8dac92b04f1d9c6
+AssetOrigin:
+  serializedVersion: 1
+  productId: 361912
+  packageName: realvirtual.io MCP Server
+  packageVersion: 1.1.2
+  assetPath: Packages/io.realvirtual.mcp/Runtime/Serialization/NativeComponentSerializer.cs
+  uploadId: 1045968
